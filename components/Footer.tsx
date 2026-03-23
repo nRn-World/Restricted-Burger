@@ -19,7 +19,7 @@ const Footer: React.FC = () => {
               <a href="#" className="w-12 h-12 rounded-full border border-zinc-800 flex items-center justify-center hover:bg-amber-500 hover:text-black hover:border-amber-500 transition-all">
                 <Facebook size={20} />
               </a>
-              <a href="mailto:contact@restrictedburger.com" className="w-12 h-12 rounded-full border border-zinc-800 flex items-center justify-center hover:bg-amber-500 hover:text-black hover:border-amber-500 transition-all">
+              <a href="mailto:bynrnworld@gmail.com" className="w-12 h-12 rounded-full border border-zinc-800 flex items-center justify-center hover:bg-amber-500 hover:text-black hover:border-amber-500 transition-all">
                 <Mail size={20} />
               </a>
             </div>
@@ -50,7 +50,7 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="pt-8 border-t border-zinc-900 text-center text-zinc-700 text-xs font-bold uppercase tracking-[0.2em]">
-          &copy; {new Date().getFullYear()} Restricted Burger Group. All Rights Reserved.
+          Created {new Date().getFullYear()} by &copy; nRn World
         </div>
       </div>
     </footer>
