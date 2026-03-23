@@ -30,7 +30,7 @@ const App: React.FC = () => {
   // Calculate total sold count for today across all time slots
   const soldToday = useMemo(() => {
     const slots = bookingsByDateAndTime[todayKey] || {};
-    return Object.values(slots).reduce((acc, val) => acc + val, 0);
+    return Object.values(slots).reduce((acc: number, val: number) => acc + val, 0);
   }, [bookingsByDateAndTime, todayKey]);
 
   // Animate the counter when the today's value changes
