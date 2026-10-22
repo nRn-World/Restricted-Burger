@@ -26,7 +26,7 @@ const BookingCalendar: React.FC<BookingCalendarProps> = ({ soldByDateAndTime, on
     if (isPast(date) && !isSameDay(date, today)) return 'past';
     
     const dateKey = format(date, 'yyyy-MM-dd');
-    const dayBookings = soldByDateAndTime[dateKey] || {};
+    const dayBookings: Record<string, number> = soldByDateAndTime[dateKey] || {};
     const totalSold = Object.values(dayBookings).reduce((acc, val) => acc + val, 0);
     
     // Check if total daily limit is reached (20/20)
@@ -83,7 +83,7 @@ const BookingCalendar: React.FC<BookingCalendarProps> = ({ soldByDateAndTime, on
 
   const status = getDayStatus(selectedDate);
   const selectedDateKey = format(selectedDate, 'yyyy-MM-dd');
-  const dayBookingsForSelected = soldByDateAndTime[selectedDateKey] || {};
+  const dayBookingsForSelected: Record<string, number> = soldByDateAndTime[selectedDateKey] || {};
   const totalSoldForSelected = Object.values(dayBookingsForSelected).reduce((acc, val) => acc + val, 0);
   const remainingForSelected = 20 - totalSoldForSelected;
 
